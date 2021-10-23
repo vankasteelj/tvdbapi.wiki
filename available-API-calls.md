@@ -1,57 +1,108 @@
 ```js
-tvdb.episodes.details({id: ''})
 
-tvdb.languages.all()
+tvdb.artwork.get({id: ''})
 
-tvdb.languages.details({id: ''})
+tvdb.artwork.extended({id: ''})
 
-tvdb.search.series({name: '', imdbId: '', zap2itId: ''}) // optional: name, imdbId, zap2itId
+tvdb.artwork.statuses()
 
-tvdb.search.get_series_params()
+tvdb.artwork.types()
 
-tvdb.series.details({id: ''})
+tvdb.awards.all()
 
-tvdb.series.actors({id: ''})
+tvdb.awards.get({id: ''})
 
-tvdb.series.episodes.all({id: ''})
+tvdb.awards.extended({id: ''})
 
-tvdb.series.episodes.query({id: '', absoluteNumber: '', airedSeason: '', airedEpisode: '', dvdSeason: '', dvdEpisode: '', imdbId: ''}) // optional: absoluteNumber, airedSeason, airedEpisode, dvdSeason, dvdEpisode, imdbId
+tvdb.awards.categories.get({id: ''})
 
-tvdb.series.episodes.get_query_params({id: ''})
+tvdb.awards.categories.extended({id: ''})
 
-tvdb.series.episodes.summary({id: ''})
+tvdb.characters.get({id: ''})
 
-tvdb.series.episodes.filter({id: '', keys: ''})
+tvdb.companies.all()
 
-tvdb.series.episodes.get_filter_params({id: ''})
+tvdb.companies.types()
 
-tvdb.series.images.all({id: ''})
+tvdb.companies.get({id: ''})
 
-tvdb.series.images.query({id: '', keyType: '', resolution: '', subKey: ''}) // optional: keyType, resolution, subKey
+tvdb.content.ratings()
 
-tvdb.series.images.get_query_params({id: ''})
+tvdb.countries()
 
-tvdb.updated.query({fromTime: '', toTime: ''}) // optional: toTime
+tvdb.entities.types()
 
-tvdb.updated.get_query_params()
+tvdb.episodes.get({id: ''})
 
-tvdb.user.details()
+tvdb.episodes.extended({id: '', meta: ''}) // optional: meta
 
-tvdb.user.favorites.all()
+tvdb.episodes.translations({id: '', language: ''})
 
-tvdb.user.favorites.remove({id: ''})
+tvdb.genders()
 
-tvdb.user.favorites.add({id: ''})
+tvdb.genres.all()
 
-tvdb.user.ratings.all()
+tvdb.genres.get({id: ''})
 
-tvdb.user.ratings.query({itemType: ''}) // optional: itemType
+tvdb.inspiration.types()
 
-tvdb.user.ratings.get_query_params()
+tvdb.languages()
 
-tvdb.user.rate({itemType: '', itemId: '', itemRating: ''})
+tvdb.lists.all()
 
-tvdb.user.unrate({itemType: '', itemId: ''})
+tvdb.lists.get({id: ''})
+
+tvdb.lists.extended({id: ''})
+
+tvdb.lists.translations({id: '', language: ''})
+
+tvdb.movies.all()
+
+tvdb.movies.get({id: ''})
+
+tvdb.movies.extended({id: '', meta: ''}) // optional: meta
+
+tvdb.movies.translations({id: '', language: ''})
+
+tvdb.movies.statuses()
+
+tvdb.people.get({id: ''})
+
+tvdb.people.extended({id: '', meta: ''}) // optional: meta
+
+tvdb.people.translations({id: '', language: ''})
+
+tvdb.people.types()
+
+tvdb.search({q: '', query: '', type: '', remote_id: '', year: '', offset: '', limit: ''}) // optional: q, query, type, remote_id, year, offset, limit
+
+tvdb.seasons.all()
+
+tvdb.seasons.get({id: ''})
+
+tvdb.seasons.extended({id: ''})
+
+tvdb.seasons.types()
+
+tvdb.seasons.translations({id: '', language: ''})
+
+tvdb.series.all()
+
+tvdb.series.get({id: ''})
+
+tvdb.series.extended({id: '', meta: ''}) // optional: meta
+
+tvdb.series.episodes.season-type({id: '', season: '', episodeNumber: ''}) // optional: season, episodeNumber
+
+tvdb.series.episodes.lang({id: '', lang: ''})
+
+tvdb.series.translations({id: '', language: ''})
+
+tvdb.series.statuses()
+
+tvdb.sources.types()
+
+tvdb.updates({since: '', type: '', action: ''}) // optional: type, action
 ```
 
 This help was generated using:
